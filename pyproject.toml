@@ -9,10 +9,10 @@ description = "Professional image compression for spine animation atlases"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "fe-giaan", email = "fe-giaan@github.com"}
+    {name = "Jacky", email = "dogiaan91@gmail.com"}
 ]
 maintainers = [
-    {name = "fe-giaan", email = "fe-giaan@github.com"}
+    {name = "Jacky", email = "dogiaan91@gmail.com"}
 ]
 keywords = ["image", "compression", "atlas", "spine", "animation", "game"]
 classifiers = [
@@ -47,10 +47,10 @@ dev = [
 compress-atlas = "imagecompresspython.scripts.compress_atlas:main"
 
 [project.urls]
-Homepage = "https://github.com/fe-giaan/ImageCompressPython"
-Documentation = "https://github.com/fe-giaan/ImageCompressPython#readme"
-Repository = "https://github.com/fe-giaan/ImageCompressPython"
-"Bug Tracker" = "https://github.com/fe-giaan/ImageCompressPython/issues"
+Homepage = "https://github.com/JackyVerse/CompressGameAtlas"
+Documentation = "https://github.com/JackyVerse/CompressGameAtlas#readme"
+Repository = "https://github.com/JackyVerse/CompressGameAtlas"
+"Bug Tracker" = "https://github.com/JackyVerse/CompressGameAtlas/issues"
 
 [tool.setuptools_scm]
 write_to = "src/imagecompresspython/_version.py"

@@ -8,8 +8,8 @@ optimized for game development with quality preservation and transparent support
 """
 
 __version__ = "1.0.0"
-__author__ = "Your Name"
-__email__ = "your-email@example.com"
+__author__ = "Jacky"
+__email__ = "dogiaan91@gmail.com"
 __description__ = "Professional image compression for spine animation atlases"
 
 from .core.atlas_compressor import AtlasCompressor

@@ -29,7 +29,7 @@ Chúng tôi luôn chào đón các đề xuất tính năng mới:
 
 ```bash
 # Fork và clone repository
-git clone https://github.com/your-username/ImageCompressPython.git
+git clone https://github.com/JackyVerse/CompressGameAtlas.git
 cd ImageCompressPython
 
 # Tạo virtual environment
@@ -158,7 +158,7 @@ mypy src/
 
 - **Issues**: [GitHub Issues](../../issues)
 - **Discussions**: [GitHub Discussions](../../discussions)
-- **Email**: your-email@example.com
+- **Email**: dogiaan91@gmail.com
 
 ## 🙏 Cảm ơn
 

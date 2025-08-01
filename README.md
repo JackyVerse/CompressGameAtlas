@@ -22,8 +22,8 @@ A professional Python project for image compression with multiple options, helpi
 
 1. Clone repository:
 ```bash
-git clone https://github.com/fe-giaan/ImageCompressPython.git
-cd ImageCompressPython
+git clone https://github.com/JackyVerse/CompressGameAtlas.git
+cd CompressGameAtlas
 ```
 
 2. Install dependencies:
@@ -181,9 +181,9 @@ This project is distributed under the MIT License. See the `LICENSE` file for mo
 
 ## 👨‍💻 Author
 
-**fe-giaan** - [fe-giaan@github.com](mailto:fe-giaan@github.com)
+**Jacky** - [dogiaan91@gmail.com](mailto:dogiaan91@gmail.com)
 
-GitHub: [@fe-giaan](https://github.com/fe-giaan)
+GitHub: [@JackyVerse](https://github.com/JackyVerse)
 
 ## 🙏 Acknowledgments
 
@@ -194,7 +194,7 @@ GitHub: [@fe-giaan](https://github.com/fe-giaan)
 
 If you encounter issues or have questions, please:
 - Create an issue on GitHub
-- Contact via GitHub: [@fe-giaan](https://github.com/fe-giaan)
+- Contact via GitHub: [@JackyVerse](https://github.com/JackyVerse)
 
 ---
 
